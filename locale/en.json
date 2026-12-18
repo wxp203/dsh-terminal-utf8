@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Terminal UTF-8 default",
+    "description": "Seeds UTF-8 environment variables into the harness process so every shell call, and the programs it starts, use UTF-8 instead of the Windows ANSI code page. Python stops printing GBK bytes, so Chinese in redirected output no longer shows as U+FFFD.",
+    "detail": "docs/DETAIL.md"
+  }
+}

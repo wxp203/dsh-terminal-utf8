@@ -1,0 +1,28 @@
+{
+  "name": "dsh-terminal-utf8",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Gives every harness terminal a UTF-8 default so Python and other CLIs stop emitting GBK bytes.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "3.19.0"
+  }
+}

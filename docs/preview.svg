@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="Broken characters in a terminal output replaced by correct UTF-8 text">
+  <defs>
+    <linearGradient id="tf-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1f2a"/>
+      <stop offset="1" stop-color="#12151c"/>
+    </linearGradient>
+    <linearGradient id="tf-good" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2f6b4a"/>
+      <stop offset="1" stop-color="#3f7d5a"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="300" fill="url(#tf-bg)"/>
+
+  <rect x="32" y="28" width="576" height="104" rx="12" fill="#20252f" stroke="#2c3340" stroke-width="1.5"/>
+  <circle cx="54" cy="50" r="5" fill="#c2554f"/>
+  <circle cx="72" cy="50" r="5" fill="#c9a24a"/>
+  <circle cx="90" cy="50" r="5" fill="#4c9a6a"/>
+
+  <g fill="#7b8798">
+    <rect x="54" y="74" width="26" height="9" rx="3"/>
+    <rect x="88" y="74" width="104" height="9" rx="3"/>
+  </g>
+
+  <g fill="#8b93a5">
+    <rect x="54" y="98" width="86" height="9" rx="3"/>
+    <rect x="148" y="98" width="16" height="9" rx="3"/>
+    <rect x="172" y="98" width="112" height="9" rx="3"/>
+    <rect x="292" y="98" width="16" height="9" rx="3"/>
+    <rect x="316" y="98" width="70" height="9" rx="3"/>
+    <rect x="394" y="98" width="16" height="9" rx="3"/>
+    <rect x="418" y="98" width="92" height="9" rx="3"/>
+  </g>
+
+  <g stroke="#5c6678" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M320 144 L320 162"/>
+    <path d="M312 154 L320 163 L328 154"/>
+  </g>
+
+  <rect x="32" y="176" width="576" height="96" rx="12" fill="url(#tf-good)" stroke="#3e8a63" stroke-width="1.5"/>
+  <circle cx="54" cy="198" r="5" fill="#c2554f" opacity="0.5"/>
+  <circle cx="72" cy="198" r="5" fill="#c9a24a" opacity="0.5"/>
+  <circle cx="90" cy="198" r="5" fill="#9fe0bd"/>
+
+  <g fill="#dff3e6">
+    <rect x="54" y="222" width="86" height="9" rx="3"/>
+    <rect x="148" y="222" width="16" height="9" rx="3"/>
+    <rect x="172" y="222" width="122" height="9" rx="3"/>
+    <rect x="302" y="222" width="16" height="9" rx="3"/>
+    <rect x="326" y="222" width="82" height="9" rx="3"/>
+    <rect x="416" y="222" width="16" height="9" rx="3"/>
+    <rect x="440" y="222" width="92" height="9" rx="3"/>
+  </g>
+  <g fill="#a9e4c2" opacity="0.6">
+    <rect x="54" y="246" width="146" height="7" rx="3"/>
+    <rect x="208" y="246" width="60" height="7" rx="3"/>
+  </g>
+
+  <path d="M598 36 l4.2 9.3 9.3 4.2 -9.3 4.2 -4.2 9.3 -4.2 -9.3 -9.3 -4.2 9.3 -4.2Z" fill="#8fd6ab" opacity="0.85"/>
+</svg>

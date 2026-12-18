@@ -1,0 +1,8 @@
+# Bundle layer: one Host entry that seeds UTF-8 environment variables into the
+# harness process, so every shell call it spawns (pwsh, its children, and the
+# Python interpreters they start) writes and reads UTF-8 instead of the Windows
+# ANSI code page.
+- insert:
+    - id: terminal-utf8
+      name: dsh-terminal-utf8
+      config: {}
