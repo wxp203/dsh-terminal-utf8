@@ -11,13 +11,25 @@
 
 ## 安装
 
-需要可用的 DeepSeek Harness。将仓库克隆到本地任意目录：
+需要可用的 DeepSeek Harness。通过 DSH CLI 安装到指定 profile（把 `desktop` 换成你实际使用的 profile，例如 `web`）：
+
+```powershell
+dsh plugin --profile desktop add github:wxp203/dsh-terminal-utf8
+```
+
+也可以克隆后以本地目录方式安装：
 
 ```powershell
 git clone https://github.com/wxp203/dsh-terminal-utf8.git
+cd dsh-terminal-utf8
+pnpm install
 ```
 
-然后在 DSH 的 **插件 → 添加插件** 中选择克隆下来的目录并启用。禁用或卸载插件后，它写入进程环境的变量会恢复为加载前的值。
+然后在 DSH 的 **插件 → 添加插件** 中选择该目录并启用。以目录方式链接安装不会自动安装依赖，所以需要先执行 `pnpm install`。禁用或卸载插件后，它写入进程环境的变量会恢复为加载前的值。
+
+## 收录声明
+
+本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。
 
 ## 用法
 

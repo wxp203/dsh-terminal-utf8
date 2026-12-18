@@ -4,6 +4,24 @@
   "private": true,
   "type": "module",
   "description": "Gives every harness terminal a UTF-8 default so Python and other CLIs stop emitting GBK bytes.",
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "terminal",
+    "utf8",
+    "encoding"
+  ],
+  "homepage": "https://github.com/wxp203/dsh-terminal-utf8#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wxp203/dsh-terminal-utf8.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wxp203/dsh-terminal-utf8/issues"
+  },
+  "main": "./index.js",
   "exports": {
     ".": "./index.js",
     "./locale/*.json": "./locale/*.json",
@@ -15,7 +33,8 @@
     "locale/*.json",
     "docs",
     "icon.svg",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ],
   "dsh": {
     "bundle": {
