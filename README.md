@@ -11,7 +11,13 @@
 
 ## 安装
 
-需要可用的 DeepSeek Harness。通过 DSH CLI 安装到 CLI 管理的 profile，例如 `web`：
+需要可用的 DeepSeek Harness。已发布到 npm，通过 DSH CLI 安装到 CLI 管理的 profile，例如 `web`：
+
+```powershell
+dsh plugin --profile web add dsh-terminal-utf8
+```
+
+也可以从 GitHub 源码安装：
 
 ```powershell
 dsh plugin --profile web add github:wxp203/dsh-terminal-utf8

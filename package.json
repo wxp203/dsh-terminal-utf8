@@ -1,7 +1,6 @@
 {
   "name": "dsh-terminal-utf8",
   "version": "1.0.0",
-  "private": true,
   "type": "module",
   "description": "Gives every harness terminal a UTF-8 default so Python and other CLIs stop emitting GBK bytes.",
   "license": "MIT",
